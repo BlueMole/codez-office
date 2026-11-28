@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-28T05:24:40-08:00",
+  "updated": "2026-11-28T05:25:04-08:00",
   "teams": {
     "Inoltro Stack": {
-      "updated": "2026-11-27T15:23:10-08:00",
+      "updated": "2026-11-28T05:25:04-08:00",
       "stale": false,
       "items": [
         {
@@ -24,6 +24,14 @@
         {
           "bot": "Páidí",
           "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
+          "title": "Tell Ozzie directly to post the plan review questions in the team room",
+          "since": "2026-11-24",
+          "blocks": "plan completeness review",
+          "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
+        },
+        {
+          "bot": "Páidí",
+          "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
           "title": "Confirm 1.3 is fully done (plan logs F2/F4/N5 only; CSV says not started)",
           "since": "2026-11-16",
           "blocks": "Order 1",
@@ -32,25 +40,9 @@
         {
           "bot": "Páidí",
           "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
-          "title": "Say if Gate H is closed on accept-risk (board still shows waiting on Marco)",
-          "since": "2026-11-16",
-          "blocks": "Gate H record",
-          "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
-        },
-        {
-          "bot": "Páidí",
-          "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
-          "title": "Pick the payment tool (plan assumes Stripe; not decided)",
-          "since": "2026-11-24",
-          "blocks": "Order 1 invoicing (3.4)",
-          "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
-        },
-        {
-          "bot": "Páidí",
-          "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
           "title": "Decide whether to rebuild the sample ($1,950 vs $1950 mismatch)",
           "since": "2026-11-13",
-          "blocks": "Sample reconciliation",
+          "blocks": "sample reconciliation",
           "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
         },
         {
@@ -66,7 +58,7 @@
           "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
           "title": "Decide on Facebook/Instagram setup",
           "since": "2026-11-12",
-          "blocks": "Organic scan ads (wk of Nov 24)",
+          "blocks": "organic scan ads",
           "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
         },
         {
@@ -82,16 +74,8 @@
           "bot_id": "d4268a05-c022-49c8-8420-21810e04537c",
           "title": "Decide on the \"4-hour\" tag in Phil's runbook (reads as a response-time promise)",
           "since": "2026-11-12",
-          "blocks": "Fulfilment runbook",
+          "blocks": "fulfilment runbook",
           "url": "grokbot://app/v1/agent?id=d4268a05-c022-49c8-8420-21810e04537c"
-        },
-        {
-          "bot": "Páidí",
-          "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
-          "title": "Confirm the fixed Gantt file opens in GanttProject",
-          "since": "2026-11-23",
-          "blocks": "Repo Gantt replacement",
-          "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
         },
         {
           "bot": "Páidí",
