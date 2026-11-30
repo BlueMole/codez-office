@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30T05:29:22-08:00",
+  "updated": "2026-11-30T05:29:41-08:00",
   "teams": {
     "Inoltro Stack": {
-      "updated": "2026-11-29T15:24:44-08:00",
+      "updated": "2026-11-30T05:29:41-08:00",
       "stale": false,
       "items": [
         {
@@ -19,6 +19,14 @@
           "title": "Approve Scan Terms (2.2) once the legal review lands",
           "since": "2026-11-27",
           "blocks": "scan offer go-live",
+          "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
+        },
+        {
+          "bot": "Páidí",
+          "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
+          "title": "Say whether the hosting-ads hold lifts now that Gate H is closed",
+          "since": "2026-11-28",
+          "blocks": "hosting/managed-package ads",
           "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
         },
         {
