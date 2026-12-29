@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-29T05:17:39-08:00",
+  "updated": "2026-12-29T05:17:41-08:00",
   "teams": {
     "Inoltro Stack": {
-      "updated": "2026-12-28T15:20:51-08:00",
+      "updated": "2026-12-29T05:17:41-08:00",
       "stale": false,
       "items": [
+        {
+          "bot": "Páidí",
+          "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
+          "title": "Decide keep going / change shape / shut down (task 6.2, due Dec 30)",
+          "since": "2026-12-28",
+          "blocks": "Inoltro next phase after Dec 30 review",
+          "url": "grokbot://app/v1/agent?id=110e6cb8-1c30-4a51-a786-e51ec2374093"
+        },
         {
           "bot": "Páidí",
           "bot_id": "110e6cb8-1c30-4a51-a786-e51ec2374093",
