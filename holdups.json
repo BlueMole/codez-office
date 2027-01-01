@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:24:12-08:00",
+  "updated": "2027-01-01T15:24:30-08:00",
   "teams": {
     "Inoltro Stack": {
       "updated": "2027-01-01T15:24:12-08:00",
@@ -120,9 +120,17 @@
       ]
     },
     "Whodis App Team": {
-      "updated": "2027-01-01T05:22:44-08:00",
+      "updated": "2027-01-01T15:24:30-08:00",
       "stale": false,
       "items": [
+        {
+          "bot": "Becky - Backend Engineer",
+          "bot_id": "59afb0dc-2eb4-4aba-8020-1f9ddcbf1d38",
+          "title": "Pick a paid Railway plan for bluemole workspace (trial expired)",
+          "since": "2027-01-01",
+          "blocks": "P0: Whodis API down — lookups, checkout, Stripe webhooks",
+          "url": "grokbot://app/v1/agent?id=59afb0dc-2eb4-4aba-8020-1f9ddcbf1d38"
+        },
         {
           "bot": "Whodis Chief of Staff · Chief of Staff for Whodisapp team",
           "bot_id": "61f39587-91d9-4f4b-8ee8-098434cdf4d4",
